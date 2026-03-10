@@ -1,0 +1,5 @@
+train: C:/Personal_file/Machine_learning_project/dataset/images/train
+val: C:/Personal_file/Machine_learning_project/dataset/images/val
+
+nc: 1
+names: ['pen']
